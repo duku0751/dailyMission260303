@@ -1,0 +1,20 @@
+    <!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>제품 목록</title>
+</head>
+<body>
+<table>
+    <form th:action="@{/product}" method="post">
+        <div>
+            <input type="text" name="name" placeholder="제품명">
+        </div>
+        <div>
+            <input type="text" name="description" placeholder="설명">
+        </div>
+        <button type="submit">제품 추가</button>
+    </form>
+</table>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>제품 목록</title>
+</head>
+<body>
+<table>
+    <thead>
+    <tr>
+        <td>#</td>
+        <td>제품명</td>
+        <td>제품 설명</td>
+        <td>작성자</td>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="product : ${products}">
+        <td th:text="${product.id}">id</td>
+        <td th:text="${product.name}">이름</td>
+        <td th:text="${product.description}">설명</td>
+        <td th:text="${product.member.name}">작성자</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
